@@ -43,7 +43,7 @@ HR can approve or deny strike contests here. Denial of a strike contest causes a
 <a href="http://imgur.com/xf6CvFs"><img src="http://i.imgur.com/xf6CvFs.png" title="source: imgur.com" /></a>
 <a href="http://imgur.com/as2QSd6"><img src="http://i.imgur.com/as2QSd6.png" title="source: imgur.com" /></a>
 
-HR can lookup employee strikes and strike probations here. When an employee gets a strike probation, he or she meets with the HR to discuss potential problems and repercussions. The HR can use this winlet to structure their discussion. In addition, the HR can review the general trend of issued strikes by filtering on Strike Type. 
+HR can lookup employee strikes and strike probations here. When an employee gets a strike probation, he or she meets with the HR to discuss potential problems and repercussions. The HR can use this winlet to lookup the related strikes of the strike probation. In addition, the HR can review the general trend of issued strikes by filtering on Strike Type. 
 
 <hr>
 
