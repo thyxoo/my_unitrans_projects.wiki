@@ -1,4 +1,4 @@
-# The Unitrans Home Page
+# The Uni Home Page
 <a href="http://imgur.com/Q33oeKd"><img src="http://i.imgur.com/Q33oeKd.png" title="source: imgur.com" /></a>
 
 # Strikes 
