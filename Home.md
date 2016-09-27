@@ -1,4 +1,5 @@
-# NOTICE: This wiki is still under revision
+# The Unitrans Home Page
+<a href="http://imgur.com/Q33oeKd"><img src="http://i.imgur.com/Q33oeKd.png" title="source: imgur.com" /></a>
 
 # Strikes 
 
@@ -147,6 +148,6 @@ I added a history tracking system for when shifts were posted for coverage. Shif
 
 <a href="http://imgur.com/Na30u98"><img src="http://i.imgur.com/Na30u98.png" title="source: imgur.com" /></a>
 
-Throughout the site there are many types that have a name, alias, and is_active field. In order to merge the redundant pages that allowed interacting with these types, I created a type management page that takes advantage of this general form to dynamically create a type based on the model name entered. This is similar to what the Django Admin page does but localizes all of the type creation under one area.
+Throughout the site there are many types that have a name, alias, and is_active field. In order to merge the redundant pages that allowed interacting with these types, I created a type management page that takes advantage of this general form to dynamically create a type based on the model name entered. This is similar to what the Django Admin page does but localizes all of the type creation under one area. This particular page is only seen by the IT Department.
 
 <hr>
