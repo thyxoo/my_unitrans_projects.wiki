@@ -55,7 +55,7 @@ I automated the Unitrans Priority Scheduling process. This is where the HR manag
 ### Scheduling Period
 <a href="http://imgur.com/qMc4kAj"><img src="http://i.imgur.com/qMc4kAj.png" title="source: imgur.com" /></a>
 
-words
+HR can create Scheduling Periods here. A Scheduling Period usually encompasses a quarter 
 
 <hr>
 
