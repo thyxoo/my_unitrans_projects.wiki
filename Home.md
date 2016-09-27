@@ -1,3 +1,5 @@
+::NOTICE:: This wiki is still under construction
+
 # Strikes 
 
 ### Strike Periods
@@ -50,8 +52,6 @@ HR can lookup employee strikes and strike probations here. When an employee gets
 
 # Scheduling
 
-I automated the Unitrans Priority Scheduling process. This is where the HR manager assigns time slots for employees to sign up for shifts. Based on their role and their lifetime hours, they will get a different level of priority for shift sign ups. This process used to be manually calculating the priority of each employee; I created a role priority system and used the new Lifetime Hours calculation to generate an excel file which sorted employees on these criteria. The HR manager fills out this file and uploads it to the website where it is parsed and entered into the database.
-
 ### Scheduling Period
 <a href="http://imgur.com/qMc4kAj"><img src="http://i.imgur.com/qMc4kAj.png" title="source: imgur.com" /></a>
 
@@ -62,14 +62,14 @@ HR can create Scheduling Periods here. A Scheduling Period encompasses a set of 
 ### Scheduling Time
 <a href="http://imgur.com/KflOgWx"><img src="http://i.imgur.com/KflOgWx.png" title="source: imgur.com" /></a>
 
-words
+This is where the HR manager assigns time slots for employees to sign up for shifts. Based on their role and their lifetime hours, they will get a different level of priority for shift sign ups. This process used to be manually calculating the priority of each employee; I created a role priority system and used the new Lifetime Hours calculation to generate an excel file which sorted employees on these criteria.
 
 <hr>
 
 ### Priority List File
 <a href="http://imgur.com/Ond0YtL"><img src="http://i.imgur.com/Ond0YtL.png" title="source: imgur.com" /></a>
 
-words
+The HR manager fills out this file and uploads it to the website where it is parsed and entered into the database.
 
 <hr>
 
