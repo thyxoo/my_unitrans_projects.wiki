@@ -1,4 +1,4 @@
-::NOTICE:: This wiki is still under construction
+# NOTICE: This wiki is still under revision
 
 # Strikes 
 
