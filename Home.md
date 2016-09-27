@@ -73,6 +73,13 @@ words
 
 <hr>
 
+### Role Priority
+<a href="http://imgur.com/9HtBMQ3"><img src="http://i.imgur.com/9HtBMQ3.png" title="source: imgur.com" /></a>
+
+words
+
+<hr>
+
 
 # Lifetime Hours
 
