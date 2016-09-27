@@ -48,8 +48,6 @@ HR can lookup employee strikes and strike probations here. When an employee gets
 <hr>
 
 
-
-
 # Scheduling
 
 I automated the Unitrans Priority Scheduling process. This is where the HR manager assigns time slots for employees to sign up for shifts. Based on their role and their lifetime hours, they will get a different level of priority for shift sign ups. This process used to be manually calculating the priority of each employee; I created a role priority system and used the new Lifetime Hours calculation to generate an excel file which sorted employees on these criteria. The HR manager fills out this file and uploads it to the website where it is parsed and entered into the database.
@@ -75,34 +73,75 @@ words
 
 <hr>
 
-# Life Time Hours
+
+# Lifetime Hours
+
+<a href="http://imgur.com/wXWCW9c"><img src="http://i.imgur.com/wXWCW9c.png" title="source: imgur.com" /></a>
 
 I designed and implemented a new way of calculating Lifetime Hours for employees. The previous implementation used a database table that had to constantly be updated based on who actually worked a shift once it ended. This was updated using a cronjob, but was consistently giving the wrong hours which resulted in many payroll issues. This was overly complex and had many dependencies throughout the site. I changed this by removing the static database table and implementing a dynamically calculated value. The calculation takes the start and end time difference of a shift and/or time card entry and aggregates the sum of the time. This happens for each job type that an employee has. The new Lifetime Hours calculation successfully corrected previous payroll errors and cemented a reliable system in place.
 
+<hr>
+
+
 # Job Types
+
+<a href="http://imgur.com/OrW8TL8"><img src="http://i.imgur.com/OrW8TL8.png" title="source: imgur.com" /></a>
 
 I implemented a history tracking system for job types. In the Job Type table there is a pay rate field and various other information. In the previous system, when the pay rate changes this makes past payroll reports erroneous. To fix this, I created a system of active time ranges for a job type to represent the various states during past and future time periods.
 
+<hr>
+
+
 # Shift Coverage
+
+<a href="http://imgur.com/pAk1Lqp"><img src="http://i.imgur.com/pAk1Lqp.png" title="source: imgur.com" /></a>
+<a href="http://imgur.com/QQH487g"><img src="http://i.imgur.com/QQH487g.png" title="source: imgur.com" /></a>
 
 Shift Coverage displays uncovered shifts, which are not covered by anyone, and coverable shifts, which are covered but posted here in hopes that another employee will take the shift.
 
+<hr>
+
+
 # Employee Management
+
+<a href="http://imgur.com/X4t19ot"><img src="http://i.imgur.com/X4t19ot.png" title="source: imgur.com" /></a>
 
 A manager viewing this page sees the employees that they oversee. To do this, I implemented a simple recursive depth first search of our role structure tree.
 
+<hr>
+
+
 # Inactive Employees
+
+<a href="http://imgur.com/hiPR0el"><img src="http://i.imgur.com/hiPR0el.png" title="source: imgur.com" /></a>
 
 To help payroll determine inactive employees who have yet to be inactivated on the website, I created a page that accepts a number of months to search for employees that have no life time hours from now to number_of_months in the past.
 
+<hr>
+
+
 # Incidents
 
-I created this page for logging incidents that occur during working hours.
+<a href="http://imgur.com/DyDBKAY"><img src="http://i.imgur.com/DyDBKAY.png" title="source: imgur.com" /></a>
+
+This page is for logging incidents that occur during working hours.
+
+<hr>
+
 
 # Shift Posting
 
+<a href="http://imgur.com/fBEokij"><img src="http://i.imgur.com/fBEokij.png" title="source: imgur.com" /></a>
+
 I added a history tracking system for when shifts were posted for coverage. Shifts have two states in this regard: posted shifts show up in shift coverage where as non-posted shifts do not.
+
+<hr>
+
 
 # Type Management
 
+<a href="http://imgur.com/Na30u98"><img src="http://i.imgur.com/Na30u98.png" title="source: imgur.com" /></a>
+
 Throughout the site there are many types that have a name, alias, and is_active field. In order to merge the redundant pages that allowed interacting with these types, I created a type management page that takes advantage of this general form to dynamically create a type based on the type name entered. This is similar to what the Django Admin page does but localizes all of the type creation under one area.
+
+<hr>
