@@ -1,20 +1,79 @@
-# Strikes
+# Strikes 
 
-I designed and implemented the Unitrans Strike System in conjunction with my manager and human resources. This system, at its core, is used for tracking employees’ misconducts and good deeds.
+### Strike Periods
+<a href="http://imgur.com/PJwLk0O"><img src="http://i.imgur.com/PJwLk0O.png" title="source: imgur.com" /></a>
+
+HR can define Strike Periods here. Strike Periods must never overlap and never have gaps in between each other. I chose to implement these time constraints by using an abstract model linked list that can be used for anything that has a start and end date and these time constraints. To make a new Strike Period you can either copy the old one and change a few fields or select "Create New Strike Period" from the drop down. Strike Periods in the future can be edited or deleted. If one is deleted the end dates and start dates of its neighbor strike periods will auto resolve.
+
+<hr>
+
+### Strike Types
+<a href="http://imgur.com/HrDZJEO"><img src="http://i.imgur.com/HrDZJEO.png" title="source: imgur.com" /></a>
+
+HR can create new Strike Types and assign values for a given Strike Period here. Strike Types exist independently of a Strike Period. This winlet allows HR to associate a Strike Type, Value, and Strike Period. 
+<hr>
 
 ### Strike Issuing
 <a href="http://imgur.com/KRubIul"><img src="http://i.imgur.com/KRubIul.png" title="source: imgur.com" /></a>
 
-Route Supervisors can enter Strikes here. The strikes that show up are only strikes that the RS viewing the page has issued. Issuing a strike is a 2-step process where the issuer must enter the occurrence time for the strike and then the remaining information. This is because strikes can be entered at any time in the past, so to determine the strike types that were available during the strike period in which the strike occurred, the datetime must first be known. Once entered, the strike will appear in Strike Review for HR to approve or deny the strike. The comment section is between HR and the Route Supervisor.
+Route Supervisors can enter Strikes here. The strikes that show up are only strikes that the RS viewing the page has issued. Issuing a strike is a 2-step process where the issuer must enter the occurrence time for the strike and then the remaining information. This is because strikes can be entered at any time in the past, so to determine the strike types that were available during the strike period in which the strike occurred, the datetime must first be known. Once entered, the strike will appear in Strike Review for HR to approve or deny the strike. The comment section is between HR and the issuing Route Supervisor.
+<hr>
 
+### Strike Review
 <a href="http://imgur.com/8ajqCXC"><img src="http://i.imgur.com/8ajqCXC.png" title="source: imgur.com" /></a>
 
-HR can review issued strikes here.   
+HR can review issued strikes here. By checking multiple boxes they can mass approve or deny a set of strikes. The comment section is between HR and the issuing Route Supervisor
+<hr>
+
+### Employee Strikes
+<a href="http://imgur.com/SJ90bwX"><img src="http://i.imgur.com/SJ90bwX.png" title="source: imgur.com" /></a>
+
+Employees can view their strikes here. The table on top presents the current Strike Period information. The red bar above the bottom table notifies the employee that they are on probation from 9/9 to 3/24. In the bottom table the employee has contested all of his strikes; they are pending for approval or denial as signified under the status column. The Value column is the Strike's value on issuance while the Effective column is how many points are counted towards a probation. If an Employee gets a Negative Strike (these are good!) then it can subtract its value from the strikes that come after the Negative Strike. Note I will be using "Positive Strike" to denote the bad kind of Strike. Negative Strikes have a window of activity where a Positive Strike can occur and still use that Negative Strike. There is also the case where not all of the Negative Strikes value is used up on 1 Positive Strike which results in the Negative Strike being claimed by multiple Positive Strikes. If any Positive Strike is contested and approved then all Negative Strikes that are claimed by the Positive Strike must be unassigned and an attempt to assign them must be made. After this, the employee's strikes are evaluated to determine if a probation should be created or extended. The cases I have presented are not comprehensive but present a typical flow in the process of evaluating strike probation.
+
+<hr>
+
+### Strike Contests
+<a href="http://imgur.com/vh5VgvA"><img src="http://i.imgur.com/vh5VgvA.png" title="source: imgur.com" /></a>
+
+HR can approve or deny strike contests here. Denial of a strike contest causes a simple state change to the strike. Approval of a strike contest, triggers an evaluation of probation and a possible reassignment of any associated Negative Strikes. The comment section is between HR and the employee that the strike was issued to.
+
+<hr>
+
+### Strike Lookup
+<a href="http://imgur.com/xf6CvFs"><img src="http://i.imgur.com/xf6CvFs.png" title="source: imgur.com" /></a>
+<a href="http://imgur.com/as2QSd6"><img src="http://i.imgur.com/as2QSd6.png" title="source: imgur.com" /></a>
+
+HR can lookup employee strikes and strike probations here. When an employee gets a strike probation, he or she meets with the HR to discuss potential problems and repercussions. The HR can use this winlet to structure their discussion. In addition, the HR can review the general trend of issued strikes by filtering on Strike Type. 
+
+<hr>
+
+
+
 
 # Scheduling
 
 I automated the Unitrans Priority Scheduling process. This is where the HR manager assigns time slots for employees to sign up for shifts. Based on their role and their lifetime hours, they will get a different level of priority for shift sign ups. This process used to be manually calculating the priority of each employee; I created a role priority system and used the new Lifetime Hours calculation to generate an excel file which sorted employees on these criteria. The HR manager fills out this file and uploads it to the website where it is parsed and entered into the database.
 
+### Scheduling Period
+<a href="http://imgur.com/qMc4kAj"><img src="http://i.imgur.com/qMc4kAj.png" title="source: imgur.com" /></a>
+
+words
+
+<hr>
+
+### Scheduling Time
+<a href="http://imgur.com/KflOgWx"><img src="http://i.imgur.com/KflOgWx.png" title="source: imgur.com" /></a>
+
+words
+
+<hr>
+
+### Priority List File
+<a href="http://imgur.com/Ond0YtL"><img src="http://i.imgur.com/Ond0YtL.png" title="source: imgur.com" /></a>
+
+words
+
+<hr>
 
 # Life Time Hours
 
