@@ -55,7 +55,7 @@ I automated the Unitrans Priority Scheduling process. This is where the HR manag
 ### Scheduling Period
 <a href="http://imgur.com/qMc4kAj"><img src="http://i.imgur.com/qMc4kAj.png" title="source: imgur.com" /></a>
 
-HR can create Scheduling Periods here. A Scheduling Period usually encompasses a quarter 
+HR can create Scheduling Periods here. A Scheduling Period encompasses a set of shifts and defines a period when they take place as well as when priority for that Scheduling Period occurs.
 
 <hr>
 
